@@ -8,19 +8,19 @@ uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 uri = 'docker://docker.io/paketobuildpacks/bellsoft-liberica:11.10.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.0'
+uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:8.12.4'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:8.13.0'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/syft:2.44.2'
+uri = 'docker://docker.io/paketobuildpacks/syft:2.44.3'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/leiningen:4.17.10'
+uri = 'docker://docker.io/paketobuildpacks/leiningen:4.17.11'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/clojure-tools:2.19.9'
+uri = 'docker://docker.io/paketobuildpacks/clojure-tools:2.19.10'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/gradle:8.10.0'
@@ -32,43 +32,43 @@ uri = 'docker://docker.io/paketobuildpacks/maven:6.26.0'
 uri = 'docker://docker.io/paketobuildpacks/sbt:6.25.4'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.9'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.10'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/executable-jar:6.17.9'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/apache-tomcat:8.12.9'
+uri = 'docker://docker.io/paketobuildpacks/apache-tomcat:8.12.10'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/apache-tomee:1.22.1'
+uri = 'docker://docker.io/paketobuildpacks/apache-tomee:1.22.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/liberty:7.2.8'
+uri = 'docker://docker.io/paketobuildpacks/liberty:7.2.9'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/dist-zip:5.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.41.1'
+uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.41.2'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/jattach:1.13.10'
+uri = 'docker://docker.io/paketobuildpacks/jattach:1.13.11'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/azure-application-insights:6.3.6'
+uri = 'docker://docker.io/paketobuildpacks/azure-application-insights:6.3.7'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/google-stackdriver:10.3.5'
+uri = 'docker://docker.io/paketobuildpacks/google-stackdriver:10.3.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/datadog:6.15.5'
+uri = 'docker://docker.io/paketobuildpacks/datadog:6.15.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/java-memory-assistant:1.12.9'
+uri = 'docker://docker.io/paketobuildpacks/java-memory-assistant:1.12.10'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/encrypt-at-rest:4.13.8'
