@@ -8,13 +8,13 @@ uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 uri = 'docker://docker.io/paketobuildpacks/bellsoft-liberica:11.10.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.1'
+uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:8.13.0'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:8.14.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/syft:2.44.3'
+uri = 'docker://docker.io/paketobuildpacks/syft:2.44.4'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/leiningen:4.17.11'
@@ -32,7 +32,7 @@ uri = 'docker://docker.io/paketobuildpacks/maven:6.26.0'
 uri = 'docker://docker.io/paketobuildpacks/sbt:6.25.4'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.10'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.11'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/executable-jar:6.17.9'
@@ -50,7 +50,7 @@ uri = 'docker://docker.io/paketobuildpacks/liberty:7.2.9'
 uri = 'docker://docker.io/paketobuildpacks/dist-zip:5.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.42.0'
+uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.42.1'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -65,7 +65,7 @@ uri = 'docker://docker.io/paketobuildpacks/azure-application-insights:6.3.7'
 uri = 'docker://docker.io/paketobuildpacks/google-stackdriver:10.3.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/datadog:6.15.6'
+uri = 'docker://docker.io/paketobuildpacks/datadog:6.15.7'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/java-memory-assistant:1.12.10'
