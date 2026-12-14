@@ -23,7 +23,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/bellsoft-liberica'
-version = '12.2.0'
+version = '11.10.6'
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
