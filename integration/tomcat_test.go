@@ -55,6 +55,8 @@ func testTomcat(t *testing.T, context spec.G, it spec.S) {
 				WithBuildpacks(javaBuildpack).
 				WithEnv(map[string]string{
 					"BP_TOMCAT_VERSION": "10.1",
+					// the sample's Gradle 8.14.2 wrapper cannot run on Java 25, the new default
+					"BP_JVM_VERSION": "21",
 				}).
 				WithTrustBuilder().
 				WithPullPolicy("never").
