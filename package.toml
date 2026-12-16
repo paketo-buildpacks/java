@@ -5,7 +5,7 @@ uri = 'build/buildpack.tgz'
 uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/bellsoft-liberica:12.2.0'
+uri = 'docker://docker.io/paketobuildpacks/bellsoft-liberica:12.3.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.2'
