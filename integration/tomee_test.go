@@ -65,7 +65,7 @@ func testTomee(t *testing.T, context spec.G, it spec.S) {
 				Execute(name, filepath.Join(source, "war-0.0.1-SNAPSHOT.war"))
 			Expect(err).NotTo(HaveOccurred(), buildLogs.String())
 
-			Expect(buildLogs).To(ContainLines(ContainSubstring("Paketo Buildpack for BellSoft Liberica")))
+			Expect(buildLogs).To(ContainLines(ContainSubstring("Paketo Buildpack for JVM Vendors")))
 			Expect(buildLogs).To(ContainLines(ContainSubstring("Paketo Buildpack for Apache Tomee")))
 
 			container, err = docker.Container.Run.

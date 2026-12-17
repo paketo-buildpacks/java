@@ -22,8 +22,8 @@ version = '3.14.8'
 optional = true
 
 [[order.group]]
-id = 'paketo-buildpacks/bellsoft-liberica'
-version = '12.3.0'
+id = 'paketo-buildpacks/jvm-vendors'
+version = '1.3.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
