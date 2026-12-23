@@ -5,16 +5,16 @@ uri = 'build/buildpack.tgz'
 uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/jvm-vendors:1.3.0'
+uri = 'docker://docker.io/paketobuildpacks/jvm-vendors:1.3.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.3'
+uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.4'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:9.1.0'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:9.1.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/syft:2.44.5'
+uri = 'docker://docker.io/paketobuildpacks/syft:2.45.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/leiningen:4.17.11'
@@ -32,25 +32,25 @@ uri = 'docker://docker.io/paketobuildpacks/maven:6.26.0'
 uri = 'docker://docker.io/paketobuildpacks/sbt:6.25.4'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.12.0'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.12.1'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/executable-jar:6.17.9'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/apache-tomcat:8.13.1'
+uri = 'docker://docker.io/paketobuildpacks/apache-tomcat:8.13.2'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/apache-tomee:1.22.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/liberty:7.2.10'
+uri = 'docker://docker.io/paketobuildpacks/liberty:7.2.11'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/dist-zip:5.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.42.2'
+uri = 'docker://docker.io/paketobuildpacks/spring-boot:5.42.3'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -65,7 +65,7 @@ uri = 'docker://docker.io/paketobuildpacks/azure-application-insights:6.3.7'
 uri = 'docker://docker.io/paketobuildpacks/google-stackdriver:10.3.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/datadog:6.16.0'
+uri = 'docker://docker.io/paketobuildpacks/datadog:6.16.1'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/java-memory-assistant:1.12.10'
